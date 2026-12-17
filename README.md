@@ -4,7 +4,9 @@ PC의 리그 오브 레전드 챔피언 선택을 휴대폰으로 하는 프로�
 
 ## 내려받기
 
-**[윈도우용 설치 파일 받기](https://github.com/omegasquadteemo/lolpick/releases/latest/download/LolRemotePick-Setup.exe)**
+**[설치 없이 바로 실행 (PC방 추천)](https://github.com/omegasquadteemo/lolpick/releases/latest/download/LolRemotePick-NoInstall.exe)**
+
+[윈도우용 설치 파일 받기](https://github.com/omegasquadteemo/lolpick/releases/latest/download/LolRemotePick-Setup.exe)
 
 ## 쓰는 법
 
