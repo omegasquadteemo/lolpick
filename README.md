@@ -1,0 +1,19 @@
+# 롤 원격 픽 (테스트판)
+
+PC의 리그 오브 레전드 챔피언 선택을 휴대폰으로 하는 프로그램이에요.
+
+## 내려받기
+
+**[윈도우용 설치 파일 받기](https://github.com/omegasquadteemo/lolpick/releases/latest/download/LolRemotePick-Setup.exe)**
+
+## 쓰는 법
+
+1. 롤을 켜고 로그인해요.
+2. 설치 파일을 실행해요. "Windows의 PC 보호" 창이 뜨면 "추가 정보" → "실행"을 눌러요.
+3. 프로그램에서 "연결 코드 만들기"를 눌러요.
+4. 휴대폰에서 https://lrp-app.lrp-relay.workers.dev 를 열고 6자리 코드를 입력해요.
+5. PC에서 "허용"을 누르면 연결돼요.
+
+---
+
+이 프로그램은 Riot Games가 만들거나 보증한 것이 아니에요. League of Legends와 관련 상표는 Riot Games, Inc.의 것이에요.
