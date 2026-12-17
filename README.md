@@ -8,6 +8,8 @@ PC의 리그 오브 레전드 챔피언 선택을 휴대폰으로 하는 프로�
 
 [윈도우용 설치 파일 받기](https://github.com/omegasquadteemo/lolpick/releases/latest/download/LolRemotePick-Setup.exe)
 
+[맥용 받기 (애플 실리콘)](https://github.com/omegasquadteemo/lolpick/releases/latest/download/LolRemotePick-Mac.dmg): 처음 열 때 막히면 파일을 오른쪽 클릭 → "열기"를 눌러요.
+
 ## 쓰는 법
 
 1. 롤을 켜고 로그인해요.
