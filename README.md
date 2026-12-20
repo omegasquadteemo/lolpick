@@ -6,6 +6,10 @@ PC의 리그 오브 레전드 챔피언 선택을 휴대폰으로 하는 프로�
 
 **https://lrp-app.lrp-relay.workers.dev**
 
+<a href="https://lrp-app.lrp-relay.workers.dev"><img src="./mobile-qr.png" width="180" alt="롤 원격 픽 휴대폰 접속 QR 코드"></a>
+
+휴대폰 카메라로 QR 코드를 스캔하거나 위 링크를 눌러 주세요.
+
 설치할 앱은 없어요. 아이폰은 사파리, 안드로이드는 크롬으로 열어요. 공유 버튼에서 "홈 화면에 추가"를 누르면 앱처럼 쓸 수 있어요.
 
 ## 내려받기
