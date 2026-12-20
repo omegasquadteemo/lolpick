@@ -2,6 +2,12 @@
 
 PC의 리그 오브 레전드 챔피언 선택을 휴대폰으로 하는 프로그램이에요.
 
+## 휴대폰 접속 주소
+
+**https://lrp-app.lrp-relay.workers.dev**
+
+설치할 앱은 없어요. 아이폰은 사파리, 안드로이드는 크롬으로 열어요. 공유 버튼에서 "홈 화면에 추가"를 누르면 앱처럼 쓸 수 있어요.
+
 ## 내려받기
 
 **[설치 없이 바로 실행 (PC방 추천)](https://github.com/omegasquadteemo/lolpick/releases/latest/download/LolRemotePick-NoInstall.exe)**
